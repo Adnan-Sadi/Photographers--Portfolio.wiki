@@ -58,3 +58,133 @@ The operating environment for the Photographer’s Portfolio is as listed below:
 * Users have previous experience with how to browse websites on the internet. 
 
 # 3.Requirements
+
+## 3.1 Functional Requirements
+
+### 3.1.1 login/signup
+As a user, I want to log in to the website, so that I have my own account.
+
+**Confirmation:**  
+* A user can sign up for the website with their own email and password.
+* A user will have a remember me option so that he/she can log in to the website automatically in the future.
+* If a user enters incorrect login information, he/she will see error messages and will have to try to log in again. 
+* A user will have a forget password option so that he/she can reset the password if necessary.
+
+### 3.1.2 User Profile
+As a user, I want to show my profile on the platform so that other people can view my profile.
+
+**Confirmation:**
+* User can add a bio about themselves on the profile 
+* User has his/her own followers on the profile 
+* User has people they follow on the platform 
+* User has photos they upload on the gallery
+
+### 3.1.3 Newsfeed
+As a user, I want a newsfeed to see the recent photos uploaded on the website by other users.
+
+**Confirmation:**
+* A user can view the recent photos uploaded by users they are following in their newsfeed.
+* Users can view the recent photos uploaded in the hashtags they are following.
+* A user can also view photos uploaded by other users or in other locations which they are not following.
+
+
+### 3.1.4 Search by name
+As a user, I can search different hashtags and names of this application's users.
+
+**Confirmation:**
+* A user can view all the images uploaded with particular hashtags by other users.
+* A user can view the images uploaded by other users by searching names 
+
+
+### 3.1.5 Comments/Likes
+As a user, I want to be able to like and comment on photos so that I can easily express my opinions about a photo.
+
+**Confirmation:**
+* A user can like a photo.
+* A user can comment on a photo.
+
+### 3.1.6 Follow
+As a user, I want to follow other users so that I can view future photos uploaded by those users.
+
+**Confirmation:**
+* A user can follow other users
+* A user can also follow hashtags.
+* A user can see who they are following on their profile page.
+* A user can see their own followers on their profile page.
+
+### 3.1.7 Photo Upload
+As a user, I want to upload photos to change my profile picture and upload pictures to my gallery.
+
+**Confirmation:**
+* A user can upload their profile picture.
+* A user can upload photos to their gallery.
+* A user can add a caption while uploading their photos.
+
+### 3.1.8 Auto watermark username on photos
+As a user, I want to add watermark on the photos I upload on my gallery so that my uploaded 
+future photos will be secure from unauthorized use or theft.
+
+**Confirmation:**
+* A user can add watermarks to their photos.
+* A user can view watermarks on other users’ photos.
+* A user can choose whether to add a watermark to their photos or not.
+
+### 3.1.9 Blog
+As a user, I want to create blogs on my profile to share my relevant thoughts and stories with others on the platform.
+
+**Confirmation:**
+* A user can create blog posts from their profile
+* A user can add hashtags to the blog posts on their profile
+* A user can see their blog posts on their own profile
+* A user can view blog posts on their newsfeed
+
+### 3.1.10 Gallery
+As a user, I want to have a gallery on my profile so that other users and I can view all the photos I have uploaded on this platform.
+
+**Confirmation:**
+* A user can see their uploaded photos on the gallery
+* A user can add different filter tags to their photos to make albums
+* A user can check all comments and likes on photos by opening them from the gallery
+* A user can see all the photos uploaded by other users on that users’ gallery
+
+### 3.1.11 Hashtag
+As a user, I want to have an option to add hashtags to my posts and also check other posts with hashtags that have been uploaded on the website.
+
+**Confirmation:**
+* A user can add hashtags to their posts
+* A user can add different hashtags to their photos to make albums
+* A user can search by hashtags to see relevant photos and blog posts
+* A user follow hashtags to view relevant posts on their newsfeed
+
+## 3.2 Non Functional Requirements
+
+### 3.2.1 Performance Requirements
+
+* The system must not accumulate high numbers of users without any fault.
+* Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
+
+### 3.2.2 Security Requirements
+
+* The system will use a secure database.
+* Normal users can just read or write information, but they can not edit or modify existing information
+
+### 3.2.3 Error Handling
+
+* OS must handle expected or unexpected errors in ways that prevent loss in information and long downtime period.
+
+### 3.2.4 Safety Requirements
+* System use must not cause any harm to human users.
+* System must not cause any financial harm to human users.
+
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
