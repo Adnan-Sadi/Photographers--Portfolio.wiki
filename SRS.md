@@ -1,4 +1,4 @@
-# Software Requirements Specification for Photographer Portfolio Web Application
+# Software Requirements Specification for Photographers' Portfolio Web Application
 
 **Prepared By**  
 Name: Afsana Chowdhury     ID:1731163642  
