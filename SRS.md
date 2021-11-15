@@ -84,7 +84,7 @@ As a user, I want a newsfeed to see the recent photos uploaded on the website by
 **Confirmation:**
 * A user can view the recent photos uploaded by users they are following in their newsfeed.
 * Users can view the recent photos uploaded in the hashtags they are following.
-* A user can also view photos uploaded by other users or in other locations which they are not following.
+* A user can also view photos uploaded by other users they are not following.
 
 
 ### 3.1.4 Search by name
