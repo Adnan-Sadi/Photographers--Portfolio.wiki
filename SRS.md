@@ -28,4 +28,33 @@ As this is an online photo sharing and management application, using the website
 
 # 2.Overall Description
 
+### 2.1 User Classes and Characteristics
+This web-based application helps photographers or people who are interested in photography. Those interested in sharing their photography and photography-related blog with an enthusiastic audience and want a distraction-free platform, it is for them. This web application is user-friendly and intuitive, so anyone can use this application to hone their photography skills.
+
+* user can be a Professional Photographer.
+* user can be an amateur Photographer.
+* user can be any photography enthusiast.
+* user can be a photo-blogger.
+
+### 2.2 User Needs
+Photographers and photo-bloggers can use this application for sharing their photographs with interested audiences. If they want, they can follow other photographers to get updates on their newsfeed. The blogs could be used to talk about photography and any relevant topics. The comments and likes feature of this application will help the users connect with each other. 
+ 
+### 2.3 Operating Environment
+The operating environment for the Photographer’s Portfolio is as listed below:
+
+**Operating system:** Any kind of OS which supports browsing.  
+**Database:** MySQL.  
+**Tools:** Python, PHP, Laravel Framework, Bootstrap.  
+
+### 2.4 Constraints
+* Since the website mainly deals with photos, we are required to have a large enough storage capacity to store all the data.
+* A stable server connection is also required so that the web application can properly interact with the database.
+* There is also a time constraint as we have to finish this project in less than two months.
+ 
+### 2.5 Assumptions
+* Users have a smartphone or pc with an internet browser to run the web application.
+* Users have a basic understanding of the English language.
+* Users have an internet connection.
+* Users have previous experience with how to browse websites on the internet. 
+
 # 3.Requirements
