@@ -6,7 +6,6 @@ Name: Abu Adnan Sadi       ID:1912186042
 Name: Nusrat Jahan Khan    ID:1911878642  
 Name: Mainuddin Hassan     ID:1812687042
 
-# Revision History
 
 # 1.Introduction
 Photography is the art that preserves memories and conveys artistic expressions with the help of technology. Good photography is considered a skill, and there are many talented professional photographers around the world. Most photographers use social media, online portfolios, and other communities on the internet to showcase their work to get exposure. Many online photography communities, forums, and social media currently exist that are essential to a photographer’s marketing toolkit. Most of them have distinct features that make them unique, but using more than one platform to share photographs becomes a hassle for the photographer. If a web app could combine the best features of renowned existing platforms with an intuitive layout, it would be convenient for professional photographers and photography enthusiasts to communicate among themselves.
