@@ -159,7 +159,7 @@ As a user, I want to have an option to add hashtags to my posts and also check o
 
 ### 3.2.1 Performance Requirements
 
-* The system must not accumulate high numbers of users without any fault.
+* The system must accumulate high numbers of users without any fault.
 * Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
 
 ### 3.2.2 Security Requirements
