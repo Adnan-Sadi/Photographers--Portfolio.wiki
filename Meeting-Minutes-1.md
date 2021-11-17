@@ -1,7 +1,13 @@
 
 Date/Location:  5-OCTOBER-2021,     Google Meet 
+
+
 Attendees:      Afsana Chowdhury (AC),     Nusrat Jahan Khan(NK),    Abu Adnan Sadi (AS),    Mainuddin Hassan(MA)
+
+
 Start Time:     7:30PM
+
+
 End Time:       8:30PM
 
 Decisions
