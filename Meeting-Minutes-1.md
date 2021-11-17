@@ -21,7 +21,7 @@ Actions
 •	Research online and come up with 1 or 2 tools for the source code documentation 
 
 
-Action	           Allocated team members      deadline
+Action	               Allocated team members          deadline
 
 Coding Standards	 AC,MA	               18/11/2021
 
