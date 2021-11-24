@@ -1,0 +1,9 @@
+# Naming Conventions:
+## Variable Name:
+## Constants Name:
+## Method Name:
+## Class Name:
+## Exception Names:
+## Controller Name:
+## Model Name:
+## Route Name:
