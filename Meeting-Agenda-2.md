@@ -1,5 +1,5 @@
 # Meeting Agenda
-Date/Location: 24.11.2021, at 9:00 PM on Google Meet
+Date/Location: 25.11.2021, at 9:00 PM on Google Meet
 
 # Information Updates/Reminders
 Over the next 7 days, we are going to work on,
