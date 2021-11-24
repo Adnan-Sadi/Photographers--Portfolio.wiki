@@ -56,12 +56,25 @@ Class names are always written in UpperCamelCase. Class names must be nouns, nev
 Exception naming basically follows the rules for naming classes. There are two possible types of exceptions: generic exceptions and specific exceptions. Generic exceptions should be named “Exception” preceded by their namespace. Specific exceptions should reside in their own sub-namespace end with the word “Exception.”
 
 **Indentation**:
-Use 4 spaces per indentation level.
+Indentation should always reflect logical structure. Real tabs should be used instead of four spaces, as this allows the most flexibility across clients.
+
 
 **Example**:
-if (this_is_one_thing and
-….that_is_another_thing):
-….do_something()
+* switch ( $type ) {
+[tab]case 'foo':
+[tab][tab]some_function();
+[tab][tab]break;
+[tab]case 'bar':
+[tab][tab]some_function();
+[tab][tab]break;
+}
+
+* $my_array = array(
+[tab]'foo'   => 'somevalue',
+[tab]'foo2'  => 'somevalue2',
+[tab]'foo3'  => 'somevalue3',
+[tab]'foo34' => 'somevalue3',
+);
 
 
 ## Controller Name:
