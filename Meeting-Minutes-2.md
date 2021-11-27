@@ -20,7 +20,7 @@ Attendees: Afsana Chowdhury (AC), Nusrat Jahan Khan(NK), Abu Adnan Sadi (AS), Ma
 | UI design for 'Homepage/Newsfeed' page       | AS                  | 30-11-2021 |
 | UI design for 'Blog View' page               | AC                  | 30-11-2021 |
 | UI design for 'Gallery'  page                | AC                  | 30-11-2021 |
-| UI design for 'follower/following' page      | NS                  | 30-11-2021 |
+| UI design for 'follower/following' page      | NK                  | 30-11-2021 |
 | UI design for 'blog writing' section         | MA                  | 30-11-2021 |
 | UI design for 'photo upload' section         | AS                  | 30-11-2021 |
 | ER Diagram                                   | AS, NK, AC          | 03-11-2021 |
