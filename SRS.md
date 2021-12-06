@@ -83,15 +83,14 @@ As a user, I want a newsfeed to see the recent photos uploaded on the website by
 
 **Confirmation:**
 * A user can view the recent photos uploaded by users they are following in their newsfeed.
-* Users can view the recent photos uploaded in the hashtags they are following.
 * A user can also view photos uploaded by other users they are not following.
 
 
 ### 3.1.4 Search by name
-As a user, I can search different hashtags and names of this application's users.
+As a user, I can search for users by usernames of this application's users.
 
 **Confirmation:**
-* A user can view all the images uploaded with particular hashtags by other users.
+* A user can search for other users by username.
 * A user can view the images uploaded by other users by searching names 
 
 
@@ -107,7 +106,6 @@ As a user, I want to follow other users so that I can view future photos uploade
 
 **Confirmation:**
 * A user can follow other users
-* A user can also follow hashtags.
 * A user can see who they are following on their profile page.
 * A user can see their own followers on their profile page.
 
@@ -133,7 +131,6 @@ As a user, I want to create blogs on my profile to share my relevant thoughts an
 
 **Confirmation:**
 * A user can create blog posts from their profile
-* A user can add hashtags to the blog posts on their profile
 * A user can see their blog posts on their own profile
 * A user can view blog posts on their newsfeed
 
@@ -145,15 +142,6 @@ As a user, I want to have a gallery on my profile so that other users and I can 
 * A user can add different filter tags to their photos to make albums
 * A user can check all comments and likes on photos by opening them from the gallery
 * A user can see all the photos uploaded by other users on that users’ gallery
-
-### 3.1.11 Hashtag
-As a user, I want to have an option to add hashtags to my posts and also check other posts with hashtags that have been uploaded on the website.
-
-**Confirmation:**
-* A user can add hashtags to their posts
-* A user can add different hashtags to their photos to make albums
-* A user can search by hashtags to see relevant photos and blog posts
-* A user follow hashtags to view relevant posts on their newsfeed
 
 ## 3.2 Non Functional Requirements
 
