@@ -1,1 +1,1 @@
-![](https://github.com/Adnan-Sadi/CSE-327-Project/blob/main/Wiki%20Images/Photographers'%20Portfolio%20Use%20Case.png)
+![](https://github.com/Adnan-Sadi/CSE-327-Project/blob/main/Wiki%20Images/Photographers'%20Portfolio%20Use%20Case(Updated).png)
