@@ -91,7 +91,6 @@
 ### Scenario:
 1. Users will be able to post photos in their gallery.
 1. Users will be able to add captions with their photos.
-1. Users will be able to add hashtags with their photos.
 1. Users will be able to share their experience by posting a blog.
 1. Users will be able to give a title to their blog.
 
@@ -225,32 +224,6 @@ User can see error message.
 3. Exception: stay in the same page if possible.<br/><br/>
 
 
-## Title: View Hashtags
-
-### Actor: User
-
-### Scenario:
-1. User can add hashtags on their posts
-2. User can view hashtags on other user’s post.
-3. User can view relevant posts by clicking on the hashtags
-
-### Exception:
-1. The required page is not available.
-1. Too many server requests is not controllable for the server.
-1. Too much user at the same time can cause server traffic.
-
-### Precondition:
-1. User can read and write English.
-2. User has device that support internet service.
-3. User has internet connection.
-4. User has to be logged in to the system.
-5. Hashtag data has to be in internal database to view relevant posts.
-
-### Postcondition:
-1. Successful: User can successfully view relevant posts by clicking on hashtags.
-2. Unsuccessful: Due to server error hashtag relevant posts can not be loaded. User can
-see error messages.
-3. Exception: stay in the same page if possible.<br/><br/>
 
 ## Title:  Add Watermark on Photos.
 
