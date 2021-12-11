@@ -25,7 +25,7 @@ The following example showcases results of a successful unit test
 ### Result:  
 ![](https://github.com/Adnan-Sadi/CSE-327-Project/blob/main/Wiki%20Images/Unit%20Test/unit_test_2.PNG)
 
-### Failed Test
+##  Failed Test
 The following example showcases results of a failed unit test. We can see from the result, the unit testing tool provides exact information about which test case method failed to validate.
 ### Source Code:
 ![](https://github.com/Adnan-Sadi/CSE-327-Project/blob/main/Wiki%20Images/Unit%20Test/unit_test_3.PNG)
