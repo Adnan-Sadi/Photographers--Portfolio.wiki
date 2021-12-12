@@ -91,8 +91,8 @@ Model name must be in singular form. It should use PascalCase. Model name must b
 
 **Example**: 
 * Customer
-* cartItems
-* studentCourse
+* CartItems
+* StudentCourse
 
 ## Route:
  
@@ -100,7 +100,7 @@ Model name must be in singular form. It should use PascalCase. Model name must b
 Url should be in plural form. Can use kebab-case if there are two words in a single part For Best Practice.
 
 **Example**: 
-* /customers/25	
+* /customers/{customer}	
 * /customers/password-reset	
 
 ### **Route Name:**
